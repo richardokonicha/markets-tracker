@@ -5,7 +5,7 @@ contourpy==1.2.0
 customtkinter==5.2.2
 cycler==0.12.1
 darkdetect==0.8.0
-fonttools==4.47.2
+fonttools==4.60.2
 idna==3.6
 kiwisolver==1.4.5
 macholib==1.16.3
